@@ -433,6 +433,15 @@ footer .f-links { display: flex; gap: 20px; }
 .q-list .qa-text::after { content: " ”"; color: var(--accent); }
 .q-list .qa-from { font-size: 13px; color: var(--ink-faint); margin-top: 8px; letter-spacing: 0.05em; }
 .q-list .qa-from b { color: var(--accent); font-weight: 600; }
+.q-explain {
+  margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line);
+  font-size: 14px; line-height: 1.85; color: var(--ink-soft);
+}
+.q-card .q-explain { margin-top: 20px; }
+.q-explain::before {
+  content: "释义"; margin-right: 8px; color: var(--accent);
+  font-size: 11px; font-weight: 600; letter-spacing: 0.12em;
+}
 
 /* 往日三则 · 折叠收纳 */
 .q-hist { border-bottom: 1px solid var(--line); }
